@@ -145,5 +145,3 @@ It helped develop practical skills in Python-based data analytics while translat
 ---
 
 **Project Category:** Data Analytics | Exploratory Data Analysis | Customer Intelligence
-
-**Author:** [Your Name]
